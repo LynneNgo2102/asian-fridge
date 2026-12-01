@@ -29,6 +29,6 @@ public record RecipeDto (
                 r.getSteps().stream().map(RecipeStep::getInstruction).toList(),
                 r.getNote(),
                 r.getImages().stream().map(i -> new Image(i.getSrc(), i.getAlt())).toList());
-        
+
     }
 }
