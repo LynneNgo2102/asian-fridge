@@ -1,4 +1,7 @@
-package com.fridgefeast.backend.recipe;
+package com.fridgefeast.backend.dto;
+import com.fridgefeast.backend.entity.Recipe;
+import com.fridgefeast.backend.entity.RecipeStep;
+
 import java.util.List;
 public record RecipeDto (
     Long id,

@@ -1,4 +1,4 @@
-package com.fridgefeast.backend.recipe;
+package com.fridgefeast.backend.entity;
 import jakarta.persistence.*;
 
 @Entity

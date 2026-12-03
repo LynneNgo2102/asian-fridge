@@ -1,4 +1,6 @@
-package com.fridgefeast.backend.recipe;
+package com.fridgefeast.backend.service;
+import com.fridgefeast.backend.dto.RecipeDto;
+import com.fridgefeast.backend.repository.RecipeRepository;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

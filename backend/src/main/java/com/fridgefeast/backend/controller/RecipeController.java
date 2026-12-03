@@ -1,4 +1,6 @@
-package com.fridgefeast.backend.recipe;
+package com.fridgefeast.backend.controller;
+import com.fridgefeast.backend.dto.RecipeDto;
+import com.fridgefeast.backend.service.RecipeService;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;

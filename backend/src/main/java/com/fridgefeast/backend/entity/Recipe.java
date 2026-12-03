@@ -1,4 +1,4 @@
-package com.fridgefeast.backend.recipe;
+package com.fridgefeast.backend.entity;
 
 import jakarta.persistence.*;
 import java.util.ArrayList;
@@ -17,9 +17,16 @@ public class Recipe {
     private int cookMinutes;
     private int servings;
     private int calories;
+    @Column(name = "protein_g")
     private double proteinG;
+
+    @Column(name = "carbs_g")
     private double carbsG;
+
+    @Column(name = "fat_g")
     private double fatG;
+
+    @Column(name = "fibre_g")
     private double fibreG;
     private String note;
 

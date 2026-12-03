@@ -1,4 +1,4 @@
-package com.fridgefeast.backend;
+package com.fridgefeast.backend.controller;
 
 import java.util.Map;
 import org.springframework.web.bind.annotation.GetMapping;

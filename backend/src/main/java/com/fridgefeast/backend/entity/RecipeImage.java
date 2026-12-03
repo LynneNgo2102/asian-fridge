@@ -1,9 +1,9 @@
-package com.fridgefeast.backend.recipe;
+package com.fridgefeast.backend.entity;
 
 import jakarta.persistence.*;
 
 @Entity
-public class RecipeStep {
+public class RecipeImage {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -15,9 +15,12 @@ public class RecipeStep {
 
     private int sortOrder;
 
-    private String instruction;
+    private String src;
 
-    protected RecipeStep() {}
+    private String alt;
 
-    public String getInstruction() { return instruction; }
+    protected RecipeImage() {}
+
+    public String getSrc() { return src; }
+    public String getAlt() { return alt; }
 }
