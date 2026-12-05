@@ -13,7 +13,7 @@ public class IngredientAlias {
 
     protected IngredientAlias() {}
 
-    public String getALias() { return alias; }
+    public String getAlias() { return alias; }
     public Ingredient getIngredient() {return ingredient;}
 
 
